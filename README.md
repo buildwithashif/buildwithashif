@@ -18,7 +18,7 @@ Currently progressing through DSA and Full Stack Development while building stro
 
 ## Profiles
 - LeetCode: buildwithashif
-- GitHub: buildwithashif
+- LinkedIn: buildwithashif
 
 ---
 *"Consistency over intensity."*
